@@ -1,0 +1,31 @@
+START HERE  (about 5 minutes)
+
+You need Claude Code first. Open Terminal (Mac) or PowerShell (Windows) and paste:
+
+  Mac:      curl -fsSL https://claude.ai/install.sh | bash
+  Windows:  irm https://claude.ai/install.ps1 | iex
+
+Then run "claude" once and log in with your Claude account. Close it.
+
+
+1. Unzip this file into your Downloads folder.
+
+2. Paste ONE line (this installs the starter set, not all 171 skills):
+
+  Mac:      cd ~/Downloads/claude-skills && bash install.sh --packs general,anthropic,languages,testing,docs
+  Windows:  cd $HOME\Downloads\claude-skills; powershell -ExecutionPolicy Bypass -File install.ps1 -Packs general,anthropic,languages,testing,docs
+
+3. Restart Claude Code. Done.
+
+
+How to use it
+  You don't call skills by hand. Open a terminal in your project folder, type "claude",
+  and ask in plain English. Claude picks the right skill itself. Try:
+    "explain this codebase to me"
+    "write pytest tests for this file"
+    "help me plan this coursework before we write code"
+    "review my changes for bugs"
+  Type /  inside Claude Code to see every command and skill you now have.
+
+Want more later?  bash install.sh --list   shows the other packs (frontend, data, devops...).
+Only use the Claude website or app, not Claude Code?  See README.md, "Claude app" section.

@@ -1,8 +1,0 @@
-# marketplace <owner/repo>  |  plugin <name@marketplace>
-marketplace anthropics/claude-plugins-official
-marketplace cloudflare/skills
-plugin superpowers@claude-plugins-official
-plugin hookify@claude-plugins-official
-plugin ralph-loop@claude-plugins-official
-plugin vercel@claude-plugins-official
-plugin cloudflare@cloudflare
